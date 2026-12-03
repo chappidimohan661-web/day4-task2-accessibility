@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-top: 25px;
+  border-bottom: 2px solid #555;
+}
+
+.tab {
+  padding: 12px 20px;
+  border: 2px solid #555;
+  background: #ffffff;
+  color: #222222;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 6px 6px 0 0;
+}
+
+.tab:hover {
+  background: #e6e6e6;
+}
+
+.tab:focus {
+  outline: 3px solid #005fcc;
+  outline-offset: 2px;
+}
+
+.tab.active {
+  background: #222222;
+  color: #ffffff;
+}
+
+.panel {
+  padding: 25px;
+  border: 2px solid #555;
+  border-top: none;
+}
+
+.panel h2 {
+  margin-top: 0;
+}

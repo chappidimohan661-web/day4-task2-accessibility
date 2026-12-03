@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 4 - Accessibility</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="container">
+    <h1>Accessibility Demo</h1>
+
+    <p>
+      This page demonstrates accessible tabs, ARIA labels,
+      keyboard navigation, and readable color contrast.
+    </p>
+
+    <div class="tabs" role="tablist" aria-label="Information tabs">
+
+      <button
+        class="tab active"
+        id="home-tab"
+        role="tab"
+        aria-selected="true"
+        aria-controls="home-panel">
+        Home
+      </button>
+
+      <button
+        class="tab"
+        id="about-tab"
+        role="tab"
+        aria-selected="false"
+        aria-controls="about-panel">
+        About
+      </button>
+
+      <button
+        class="tab"
+        id="contact-tab"
+        role="tab"
+        aria-selected="false"
+        aria-controls="contact-panel">
+        Contact
+      </button>
+
+    </div>
+
+    <section
+      id="home-panel"
+      class="panel active"
+      role="tabpanel"
+      aria-labelledby="home-tab">
+      <h2>Home</h2>
+      <p>Welcome to the accessible web page.</p>
+    </section>
+
+    <section
+      id="about-panel"
+      class="panel"
+      role="tabpanel"
+      aria-labelledby="about-tab"
+      hidden>
+      <h2>About</h2>
+      <p>This page follows basic accessibility practices.</p>
+    </section>
+
+    <section
+      id="contact-panel"
+      class="panel"
+      role="tabpanel"
+      aria-labelledby="contact-tab"
+      hidden>
+      <h2>Contact</h2>
+      <p>You can navigate the tabs using the keyboard.</p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
